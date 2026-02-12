@@ -1,0 +1,67 @@
+2024-12-30T09:38:01.636Z - normal: Load ~/.CocosCreator/settings.json
+2024-12-30T09:38:02.791Z - normal: Initializing Asset Database
+2024-12-30T09:38:02.794Z - normal: checking language setting...
+2024-12-30T09:38:02.795Z - normal: Language: zh
+2024-12-30T09:38:03.485Z - success: preview server running at http://localhost:7456
+2024-12-30T09:38:03.488Z - success: protocol editor-framework registered
+2024-12-30T09:38:03.488Z - success: protocol app registered
+2024-12-30T09:38:03.488Z - success: protocol theme registered
+2024-12-30T09:38:03.489Z - success: protocol packages registered
+2024-12-30T09:38:03.489Z - success: protocol uuid registerred
+2024-12-30T09:38:03.489Z - success: protocol db registerred
+2024-12-30T09:38:03.489Z - success: protocol thumbnail registerred
+2024-12-30T09:38:03.489Z - success: protocol unpack registerred
+2024-12-30T09:38:03.489Z - success: protocol disable-commonjs registerred
+2024-12-30T09:38:03.713Z - normal: connected!
+2024-12-30T09:38:03.713Z - normal: Check project D:\ccc_restore\欢乐水果机_20241230_2_0_8\yyy_restore
+2024-12-30T09:38:03.715Z - normal: Initializing project D:\ccc_restore\欢乐水果机_20241230_2_0_8\yyy_restore
+2024-12-30T09:38:04.114Z - normal: Initializing Cocos2d
+2024-12-30T09:38:04.738Z - normal: Initializing engine extends
+2024-12-30T09:38:04.754Z - success: asset-db-debugger loaded
+2024-12-30T09:38:04.756Z - success: baidu-adapter loaded
+2024-12-30T09:38:04.757Z - success: code-editor loaded
+2024-12-30T09:38:04.757Z - success: color-picker loaded
+2024-12-30T09:38:04.845Z - success: fb-audience-network loaded
+2024-12-30T09:38:04.907Z - success: fb-live-stream loaded
+2024-12-30T09:38:04.911Z - success: google-play-instant loaded
+2024-12-30T09:38:04.915Z - success: huawei-runtime loaded
+2024-12-30T09:38:04.915Z - success: jsb-adapter loaded
+2024-12-30T09:38:04.919Z - success: oppo-runtime loaded
+2024-12-30T09:38:04.921Z - success: package-manager loaded
+2024-12-30T09:38:05.034Z - success: qqplay-adapter loaded
+2024-12-30T09:38:05.036Z - success: runtime-dev-tools loaded
+2024-12-30T09:38:05.039Z - success: sdkbox loaded
+2024-12-30T09:38:05.042Z - success: tester loaded
+2024-12-30T09:38:05.043Z - success: ui-grid loaded
+2024-12-30T09:38:05.044Z - success: ui-kit-preview-extra loaded
+2024-12-30T09:38:05.046Z - success: ui-kit-preview loaded
+2024-12-30T09:38:05.047Z - success: ui-kit loaded
+2024-12-30T09:38:05.048Z - success: ui-tree loaded
+2024-12-30T09:38:05.052Z - success: vivo-runtime loaded
+2024-12-30T09:38:05.053Z - success: weapp-adapter loaded
+2024-12-30T09:38:05.088Z - success: assets loaded
+2024-12-30T09:38:05.089Z - success: builder loaded
+2024-12-30T09:38:05.356Z - success: cocos-services loaded
+2024-12-30T09:38:05.359Z - success: console loaded
+2024-12-30T09:38:05.389Z - success: fb-instant-games loaded
+2024-12-30T09:38:05.390Z - success: google-instant-games loaded
+2024-12-30T09:38:05.395Z - success: hierarchy loaded
+2024-12-30T09:38:05.397Z - success: inspector loaded
+2024-12-30T09:38:05.398Z - success: keystore loaded
+2024-12-30T09:38:05.408Z - success: node-library loaded
+2024-12-30T09:38:05.417Z - success: package-asset loaded
+2024-12-30T09:38:05.423Z - success: preferences loaded
+2024-12-30T09:38:05.430Z - success: project-exporter loaded
+2024-12-30T09:38:05.434Z - success: project-importer loaded
+2024-12-30T09:38:05.440Z - success: project-settings loaded
+2024-12-30T09:38:05.447Z - success: scene loaded
+2024-12-30T09:38:05.454Z - success: simulator-debugger loaded
+2024-12-30T09:38:05.463Z - success: sprite-editor loaded
+2024-12-30T09:38:05.474Z - success: store loaded
+2024-12-30T09:38:05.478Z - success: timeline loaded
+2024-12-30T09:38:05.584Z - success: im-plugin loaded
+2024-12-30T09:38:07.363Z - normal: Loading packages
+2024-12-30T09:38:07.369Z - normal: Watching packages
+2024-12-30T09:38:07.796Z - normal: Run Application
+2024-12-30T09:38:08.092Z - info: Cocos Services load base data!
+2024-12-30T09:44:27.254Z - info: shutdown preview server
