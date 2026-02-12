@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "081be3a1-b96f-43fb-a9f3-4113b685ca58",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 426,
+  "height": 125,
+  "platformSettings": {},
+  "subMetas": {
+    "复制微信号_0002_图层-4": {
+      "ver": "1.0.4",
+      "uuid": "2a147f46-f820-4049-8121-d5843bfe171a",
+      "rawTextureUuid": "081be3a1-b96f-43fb-a9f3-4113b685ca58",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 426,
+      "height": 125,
+      "rawWidth": 426,
+      "rawHeight": 125,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

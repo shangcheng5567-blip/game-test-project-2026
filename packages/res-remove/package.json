@@ -1,0 +1,25 @@
+{
+  "name": "res-remove",
+  "version": "1.0.5",
+  "description": "用于查询项目重复资源,并选择保留资源. 插件将自动处理资源删除后的引用匹配问题",
+  "author": "Andrewlu",
+  "main": "main.js",
+  "main-menu": {
+    "i18n:MAIN_MENU.package.title/超级资源清理": {
+      "message": "res-remove:open",
+      "accelerator": "CmdOrCtrl+Shift+C"
+    }
+  },
+  "panel": {
+    "main": "pannel/index.js",
+    "type": "dockable",
+    "title": "超级资源清理",
+    "engineSupport": true,
+    "width": 700,
+    "height": 800,
+    "resizable": false
+  },
+  "dependencies": {
+    "lodash": "^4.17.21"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "225ea934-0824-49e1-a5db-c070f768f8fc",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 426,
+  "height": 124,
+  "platformSettings": {},
+  "subMetas": {
+    "添加微信_0000_图层-2": {
+      "ver": "1.0.4",
+      "uuid": "d9c1943d-0372-417d-8eac-6bcbeedfc809",
+      "rawTextureUuid": "225ea934-0824-49e1-a5db-c070f768f8fc",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 426,
+      "height": 124,
+      "rawWidth": 426,
+      "rawHeight": 124,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

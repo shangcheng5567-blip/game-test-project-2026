@@ -1,0 +1,34 @@
+
+77.png
+size: 709,168
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+77
+  rotate: true
+  xy: 592, 11
+  size: 155, 115
+  orig: 161, 127
+  offset: 3, 8
+  index: -1
+HUANG77
+  rotate: false
+  xy: 206, 5
+  size: 193, 161
+  orig: 196, 166
+  offset: 2, 4
+  index: -1
+LAN77
+  rotate: false
+  xy: 401, 3
+  size: 189, 163
+  orig: 193, 172
+  offset: 2, 7
+  index: -1
+LV77
+  rotate: false
+  xy: 2, 2
+  size: 202, 164
+  orig: 205, 167
+  offset: 1, 1
+  index: -1

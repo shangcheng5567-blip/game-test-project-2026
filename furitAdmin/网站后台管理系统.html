@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<!-- saved from url=(0014)about:internet -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>网站后台管理系统</title>
+    <link id="layuicss-laydate" rel="stylesheet" href="./网站后台管理系统_files/laydate.css" media="all"><link id="layuicss-layer" rel="stylesheet" href="./网站后台管理系统_files/layer.css" media="all"><link id="layuicss-skincodecss" rel="stylesheet" href="./网站后台管理系统_files/code.css" media="all"></head><body class="layui-layout-body"><meta name="viewport" content="width=device-width,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no" >
+    <meta name="viewport" content="width=device-width, initial-scale=1" >
+    <link rel="stylesheet" href="./网站后台管理系统_files/layui.css">
+    <link rel="stylesheet" href="./网站后台管理系统_files/base.css">
+    <link rel="stylesheet" href="./网站后台管理系统_files/fonts.css">
+    <link rel="stylesheet" href="./网站后台管理系统_files/mypublic.css">
+    <style type="text/css">
+        @media only screen and (max-width: 1400px){
+            body,html{
+                width: 1600px;
+            }
+            .layui-card {
+
+                width: 1600px;
+            }
+            .layui-body{
+                height: 600px;
+                width: 1600px;
+            }
+        }
+    </style>
+    
+
+
+<div class="layui-layout layui-layout-admin">
+    <div class="layui-header layui-bg-green">
+        <div class="layui-logo">后台管理系统</div>
+        <ul class="layui-nav layui-layout-left">
+                        <li class="layui-nav-item layui-this">
+                <a href="http://154.64.255.164/admin/user/index"><i class="fa fa-users"></i> 首页</a>
+            </li>
+                        <li class="layui-nav-item ">
+                <a href="http://154.64.255.164/admin/database/index"><i class="fa fa-puzzle-piece"></i> 扩展</a>
+            </li>
+                    <span class="layui-nav-bar" style="left: 0px; top: 45px; width: 0px; opacity: 0;"></span></ul>
+        <ul class="layui-nav layui-layout-right">
+            <li class="layui-nav-item"><a href="http://154.64.255.164/" target="_blank"><i class="fa fa-home"></i> 网站首页</a></li>
+            <li class="layui-nav-item"><a href="http://154.64.255.164/admin/index/clear.html" class="ajax-action"><i class="fa fa-trash"></i> 清除缓存</a></li>
+            <li class="layui-nav-item">
+                <a href="javascript:;"><i class="fa fa-user"></i> admin<span class="layui-nav-more"></span></a>
+                <dl class="layui-nav-child">
+                    <dd><a href="http://154.64.255.164/admin/index/editpassword.html">修改密码</a></dd>
+                    <dd><a href="http://154.64.255.164/admin/index/logout.html">退出登录</a></dd>
+                </dl>
+            </li>
+        <span class="layui-nav-bar"></span></ul>
+    </div>
+    <div class="layui-side layui-bg-black">
+        <div class="layui-side-scroll">
+            <ul class="layui-nav layui-nav-tree">
+               
+                                <li class="layui-nav-item layui-nav-itemed">
+                <a href="javascript:;"><i class="fa fa-users fa-fw"></i> 会员管理<span class="layui-nav-more"></span></a>
+                                <dl class="layui-nav-child">
+                                        <dd><a href="http://154.64.255.164/admin/user/index">会员列表</a></dd>
+                                        <dd><a href="http://154.64.255.164/admin/user/log">会员日志</a></dd>
+                                        <dd><a href="http://154.64.255.164/admin/user/presentation">提现管理</a></dd>
+                                        <dd><a href="http://154.64.255.164/admin/user/game_log">游戏日志</a></dd>
+                                    </dl>
+                                </li>
+                                <li class="layui-nav-item layui-nav-itemed">
+                <a href="javascript:;"><i class="fa fa-book fa-fw"></i> 卡密充值<span class="layui-nav-more"></span></a>
+                                <dl class="layui-nav-child">
+                                        <dd><a href="http://154.64.255.164/admin/kalman/index">卡密列表</a></dd>
+                                    </dl>
+                                </li>
+                                <li class="layui-nav-item layui-nav-itemed">
+                <a href="javascript:;"><i class="fa fa-gear fa-fw"></i> 系统设置<span class="layui-nav-more"></span></a>
+                                <dl class="layui-nav-child">
+                                        <dd><a href="http://154.64.255.164/admin/auth/game">概率设置</a></dd>
+                                        <dd class="layui-this"><a href="http://154.64.255.164/admin/config/setting">基本设置</a></dd>
+                                    </dl>
+                                </li>
+                                <li class="layui-nav-item layui-nav-itemed">
+                <a href="javascript:;"><i class=" fa-fw"></i> 代理管理<span class="layui-nav-more"></span></a>
+                                <dl class="layui-nav-child">
+                                        <dd><a href="http://154.64.255.164/admin/dealer/apply">代理申请</a></dd>
+                                    </dl>
+                                </li>
+                            <span class="layui-nav-bar" style="top: 312.5px; height: 0px; opacity: 0;"></span></ul>
+        </div>
+    </div>
+    <div class="layui-breadcrumb" style="visibility: visible;">
+                <a><cite>首页</cite></a><span lay-separator="">/</span>
+                <a><cite>系统设置</cite></a><span lay-separator="">/</span>
+                <a><cite>基本设置</cite></a>
+            </div>
+    <div class="layui-body">
+        
+<div class="layui-card">
+    <div class="layui-card-body">
+        <div class="layui-tab layui-tab-brief" lay-filter="group">
+            <ul class="layui-tab-title">
+                                <li class="layui-this" lay-id="website">网站配置</li>
+                                <li lay-id="contact">联系方式</li>
+                            </ul>
+            <div class="layui-tab-content">
+                                <div class="layui-tab-item layui-show">
+                    <form action="http://154.64.255.164/admin/config/setting.html" class="layui-form" method="post">
+                                                <div class="layui-form-item">
+                            <label class="layui-form-label">游戏规则</label>
+                            <div class="layui-input-block">
+                                                                <textarea name="vbmOeY" placeholder="请输入游戏规则" class="layui-textarea"></textarea>
+                                                            </div>
+                        </div>
+                                                <div class="layui-form-item">
+                            <label class="layui-form-label">分销规则</label>
+                            <div class="layui-input-block">
+                                                                <textarea name="penRe7" placeholder="请输入分销规则" class="layui-textarea">复制推广链接发给别人注册成功后，即可成为你的徒弟，你的徒弟每一次的投注，不论输赢，都会自动给你带来1%的金币提成！你徒弟的徒弟，一样可以给你带来1%的提成！总共可以产生二级下线徒弟！</textarea>
+                                                            </div>
+                        </div>
+                                                <div class="layui-form-item">
+                            <label class="layui-form-label">推广赠送</label>
+                            <div class="layui-input-block">
+                                                                <input type="text" name="xbojag" value="0" placeholder="请输入推广赠送" class="layui-input">
+                                                            </div>
+                        </div>
+                                                <div class="layui-form-item">
+                            <label class="layui-form-label">分销提成</label>
+                            <div class="layui-input-block">
+                                                                <input type="text" name="Rb41dB" value="0.01" placeholder="请输入分销提成" class="layui-input">
+                                                            </div>
+                        </div>
+                                                <div class="layui-form-item">
+                            <label class="layui-form-label">赠送金币</label>
+                            <div class="layui-input-block">
+                                                                <input type="text" name="7e5Ba2" value="1" placeholder="请输入赠送金币" class="layui-input">
+                                                            </div>
+                        </div>
+                                                <div class="layui-form-item">
+                            <div class="layui-input-block">
+                                <button class="layui-btn" lay-filter="i" lay-submit="">保存</button>
+                                <button class="layui-btn layui-btn-primary" type="reset">重置</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                                <div class="layui-tab-item ">
+                    <form action="http://154.64.255.164/admin/config/setting.html" class="layui-form" method="post">
+                                                <div class="layui-form-item">
+                            <label class="layui-form-label">客服微信号</label>
+                            <div class="layui-input-block">
+                                                                <input type="text" name="DdwRb1" value="11112222" placeholder="请输入客服微信号" class="layui-input">
+                                                            </div>
+                        </div>
+                                                <div class="layui-form-item">
+                            <div class="layui-input-block">
+                                <button class="layui-btn" lay-filter="i" lay-submit="">保存</button>
+                                <button class="layui-btn layui-btn-primary" type="reset">重置</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                            </div>
+        </div>
+    </div>
+</div>
+
+    </div>
+</div>
+<script src="./网站后台管理系统_files/layui.all.js.下载"></script>
+<script src="./网站后台管理系统_files/jquery.min.js.下载"></script>
+<script src="./网站后台管理系统_files/layui.base.js.下载"></script>
+
+<script>
+var layid = location.hash.replace(/^#group=/, '');
+element.tabChange('group', layid);
+
+element.on('tab(group)', function (elem) {
+    location.hash = 'group=' + $(this).attr('lay-id');
+});
+</script>
+
+
+</meta name="viewport" content="width=device-width, initial-scale=1" ></meta name="viewport" content="width=device-width,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no" ></body></html>

@@ -1,0 +1,90 @@
+
+baozi.png
+size: 1238,176
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hz1
+  rotate: false
+  xy: 966, 3
+  size: 64, 31
+  orig: 64, 31
+  offset: 0, 0
+  index: -1
+hz2
+  rotate: true
+  xy: 1043, 3
+  size: 86, 41
+  orig: 88, 43
+  offset: 0, 2
+  index: -1
+s1
+  rotate: true
+  xy: 843, 26
+  size: 148, 121
+  orig: 148, 121
+  offset: 0, 0
+  index: -1
+s2
+  rotate: true
+  xy: 1043, 91
+  size: 83, 179
+  orig: 83, 179
+  offset: 0, 0
+  index: -1
+s3
+  rotate: false
+  xy: 966, 36
+  size: 75, 138
+  orig: 78, 143
+  offset: 2, 4
+  index: -1
+st
+  rotate: true
+  xy: 117, 4
+  size: 170, 410
+  orig: 175, 410
+  offset: 5, 0
+  index: -1
+tf
+  rotate: false
+  xy: 1200, 34
+  size: 36, 55
+  orig: 36, 56
+  offset: 0, 1
+  index: -1
+tou
+  rotate: true
+  xy: 728, 21
+  size: 153, 113
+  orig: 153, 114
+  offset: 0, 1
+  index: -1
+tui
+  rotate: false
+  xy: 2, 2
+  size: 113, 172
+  orig: 113, 172
+  offset: 0, 0
+  index: -1
+weiba
+  rotate: false
+  xy: 529, 17
+  size: 197, 157
+  orig: 197, 157
+  offset: 0, 0
+  index: -1
+xiazui
+  rotate: false
+  xy: 1086, 7
+  size: 112, 82
+  orig: 113, 82
+  offset: 1, 0
+  index: -1
+ya
+  rotate: false
+  xy: 843, 4
+  size: 62, 20
+  orig: 65, 22
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,138 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "tlbb",
+  "_duration": 0.6833333333333333,
+  "speed": 0.4,
+  "curveData": {
+    "paths": {
+      "0000": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "bb601e76-3ee9-42f0-a62b-66b02224f7be"
+                }
+              },
+              {
+                "frame": 0.05,
+                "value": {
+                  "__uuid__": "3266385e-d35d-41c8-a6be-094cc8d1282e"
+                }
+              },
+              {
+                "frame": 0.1,
+                "value": {
+                  "__uuid__": "b8a2d32b-51ab-492a-b453-4e0f4923e6a6"
+                }
+              },
+              {
+                "frame": 0.11666666666666667,
+                "value": {
+                  "__uuid__": "3a9eab40-ff97-44ae-8512-f06ab15dbda1"
+                }
+              },
+              {
+                "frame": 0.16666666666666666,
+                "value": {
+                  "__uuid__": "a96c7724-3a11-4e72-a557-b5164c584a9c"
+                }
+              },
+              {
+                "frame": 0.18333333333333332,
+                "value": {
+                  "__uuid__": "a3401179-9d18-42a2-85d9-fc181ea76ee4"
+                }
+              },
+              {
+                "frame": 0.23333333333333334,
+                "value": {
+                  "__uuid__": "d4aecc8b-ca5e-40ac-b0aa-73374ab8ecf2"
+                }
+              },
+              {
+                "frame": 0.25,
+                "value": {
+                  "__uuid__": "70e2c6a9-afca-4394-bf74-bc99d6ac2210"
+                }
+              },
+              {
+                "frame": 0.3,
+                "value": {
+                  "__uuid__": "92efd169-6c64-49ad-9dc7-bc35adc6ec50"
+                }
+              },
+              {
+                "frame": 0.3333333333333333,
+                "value": {
+                  "__uuid__": "9a36535d-6480-4ea1-9d27-ee8d74c1eb19"
+                }
+              },
+              {
+                "frame": 0.36666666666666664,
+                "value": {
+                  "__uuid__": "1708438b-e3f0-424e-9646-ef883beefe54"
+                }
+              },
+              {
+                "frame": 0.4,
+                "value": {
+                  "__uuid__": "e790cf4f-5656-41eb-aae7-2616136245d4"
+                }
+              },
+              {
+                "frame": 0.43333333333333335,
+                "value": {
+                  "__uuid__": "b2424afd-0a6c-4070-99f4-19e1a0fffe2a"
+                }
+              },
+              {
+                "frame": 0.4666666666666667,
+                "value": {
+                  "__uuid__": "062abf00-6937-4a99-bee4-6f1b23413339"
+                }
+              },
+              {
+                "frame": 0.5,
+                "value": {
+                  "__uuid__": "47306ef1-76b4-4a59-85aa-bbf0ad8bb227"
+                }
+              },
+              {
+                "frame": 0.5333333333333333,
+                "value": {
+                  "__uuid__": "df3a0ab4-d636-47f9-a24e-3977dd8cc419"
+                }
+              },
+              {
+                "frame": 0.5666666666666667,
+                "value": {
+                  "__uuid__": "645d0c7f-1d93-4f7c-87a0-8afbfdffcde6"
+                }
+              },
+              {
+                "frame": 0.6,
+                "value": {
+                  "__uuid__": "ffcf8ce7-696b-43df-b647-495b34302dd5"
+                }
+              },
+              {
+                "frame": 0.6333333333333333,
+                "value": {
+                  "__uuid__": "5c28ac84-6c85-4130-9926-a2df1732ec49"
+                }
+              },
+              {
+                "frame": 0.6666666666666666,
+                "value": {
+                  "__uuid__": "24d2687b-8b21-4433-ac43-83f15b2755fa"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "c39ec5b2-d840-4b04-b2c1-3164490c9a0d",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 302,
+  "height": 55,
+  "platformSettings": {},
+  "subMetas": {
+    "找回密码_0000_0": {
+      "ver": "1.0.4",
+      "uuid": "da6d50e6-2de5-41fe-9962-de5e6aabb0ca",
+      "rawTextureUuid": "c39ec5b2-d840-4b04-b2c1-3164490c9a0d",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 302,
+      "height": 55,
+      "rawWidth": 302,
+      "rawHeight": 55,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

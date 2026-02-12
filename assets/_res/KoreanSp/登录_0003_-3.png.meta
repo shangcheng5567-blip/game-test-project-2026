@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "715fe9df-9d15-4ef1-ae14-a8596c1130cb",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 317,
+  "height": 159,
+  "platformSettings": {},
+  "subMetas": {
+    "登录_0003_-3": {
+      "ver": "1.0.4",
+      "uuid": "f9a61fc8-bb4d-4298-b8b6-903f531eb2eb",
+      "rawTextureUuid": "715fe9df-9d15-4ef1-ae14-a8596c1130cb",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 317,
+      "height": 159,
+      "rawWidth": 317,
+      "rawHeight": 159,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}
